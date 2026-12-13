@@ -1,3 +1,19 @@
+## About this fork
+
+This is a personal fork of [mumble-voip/mumble](https://github.com/mumble-voip/mumble). Its one
+change on `master` is an extra client theme:
+
+- **Discord theme** (`themes/Discord/`): a dark stylesheet using Discord's dark colour palette,
+  registered in `themes/DefaultTheme.qrc` so it can be picked in the client's theme settings
+  next to the built-in ones.
+
+Two unmerged experiment branches add a standalone Windows updater
+(`copilot/create-windows-executable`, `installer/MumbleUpdater.cs`) and a manual Windows release
+workflow (`copilot/create-windows-release`). Everything else is upstream Mumble (last merged from
+upstream in October 2026); the rest of this README is upstream's.
+
+---
+
 ![Mumble screenshot](screenshots/Mumble.png)
 
 # Mumble - Open Source voice-chat software
